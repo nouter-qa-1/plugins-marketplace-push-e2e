@@ -1,0 +1,1 @@
+{"name":"plugins-marketplace-push-e2e","owner":{"name":"Nouter QA"},"plugins":[{"name":"push-kit","source":"./push-kit","description":"Test plugin that a push changes."}]}
